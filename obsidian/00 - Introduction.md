@@ -42,6 +42,17 @@ Built and optimized an end-to-end notebook to generate a 3D **Gaussian Splatting
 
 ---
 
+## Progress Log — 2026-11-24 to 2026-12-15
+
+### 3. Study Roadmap & Technical Reading Guides (2026-11-24 to 2026-12-04)
+- Created the 12-week M.Sc. study guide (`guia_de_estudos_3dgs.pdf`) and 6 structured technical reading guides (`leitura_01` through `leitura_06`) covering Kerbl et al. (2023), LGM (Tang et al., 2024), MPEG-I GSC (GS4/GS5), the 3DGS-QA Survey (Liu et al., 2026), subjective benchmarks (`3DGS-IEval-15K` & `3DGSQA`), and `GS-PQM` (Martin et al., 2026).
+
+### 4. PPGI/UnB Selection & Research Proposal (2026-12-14 to 2026-12-15)
+- Analyzed **Edital PPGI/UnB nº 07/2026** (2027/1 M.Sc. intake, deadline `2026-12-23 18:00`), added `logo_unb.png`, built a compliant LaTeX proposal template, drafted/reviewed all mandatory sections (Introduction, Justification, Objectives, Literature Review, Methodology, Work Plan, Schedule), and audited the 10 cited references.
+- Full details and submission checklist tracked in [[01 - PPGI UnB Selection & Research Proposal]].
+
+---
+
 ## Next Steps
 
 - [ ] Run `gaussian_splatting_lgm_test.ipynb` end-to-end and log benchmarks (inference time, peak VRAM, `.ply` file size, and final Gaussian count).
